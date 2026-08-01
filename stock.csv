@@ -1,0 +1,6 @@
+item_name,current_quantity,reorder_threshold
+Pen,15,20
+Book,30,15
+Pencil,5,15
+Notebook,0,25
+Eraser,12,12
